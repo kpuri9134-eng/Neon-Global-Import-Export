@@ -54,15 +54,28 @@ Most B2B export-import portals feel static and cold. **NEON** pairs an orange-an
 
 ---
 
+<h1>step to run</h1>
+
+<p>
+  <br>
+1) go to folder and type : cd C:\Users\prata\Downloads\neon-corporate-website\neon-corporate-website
+<br>npm install</br></br>
+
+2)Remove-Item -Recurse -Force node_modules\.vite -ErrorAction SilentlyContinue
+npm run dev -- --force
+  
+</p>
+
 ## 🧭 User Journey Flow
-<h1>
-  ScreenShot
+<br><h1>
+  OutPut ScreenShot</h1></br>
   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42f97d5c-9bdf-479f-bedb-0f01b53f826d" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/588e309f-6162-4dff-bc0d-e97a727c298c" />
   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6641e5eb-ba4f-4194-b774-4300f957b5b3" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66928fe5-3f25-45bb-b3f8-1c9a644e2699" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e3af9eb6-aa6f-45bc-a01d-979036e231ef" />
 
-</h1>
+
   
 
     
